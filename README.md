@@ -1,26 +1,45 @@
-# Awesome-Embedded-Financial-Services
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Embedded Financial Services Banner" width="100%"/>
+</p>
 
-## Top Embedded Financial Services Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.g//jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Financial-Services/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Financial-Services?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Financial-Services/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub oollowers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Banking-as-a-Service, Payment Orchestration & Self-Hosted Core Banking Engines*  
+# 🏦 Awesome Embedded Financial Services
+
+## 🚀 Top Embedded Financial Services, Banking-as-a-Service (BaaS) & Core Banking Ecosystem
+
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Banking-as-a-Service (BaaS), Payment Orchestration, Embedded Finance APIs & Self-Hosted Core Banking Engines*  
 **Last updated: March 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Embedded Financial Services**. These tools help platforms embed banking, payments, and treasury capabilities directly into their products—covering everything from BaaS APIs that provision accounts and issue cards to open-source core banking engines that provide ledger, compliance, and payment orchestration primitives on your own infrastructure.
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Embedded Financial Services**. These tools help fintechs and software platforms embed banking, payments, card issuing, and treasury capabilities directly into their products—covering everything from BaaS APIs that provision FDIC-insured accounts to open-source core banking engines that provide double-entry ledgers, KYC/AML compliance, and payment orchestration primitives on your own infrastructure.
 
-**Examples** include Stripe Treasury, Unit, Synctera, Treasury Prime, Modern Treasury, Moov, Mifos/Fineract, and Hyperswitch (the category leaders).
+**Examples** include Stripe Treasury, Modern Treasury, Unit, Treasury Prime, Synctera, Moov, Hyperswitch, Kill Bill, and Apache Fineract.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted core banking, open-source payment orchestration, and community-driven financial infrastructure—ideal for fintechs seeking data sovereignty, avoiding per-account or per-transaction SaaS fees, and maintaining full control over their ledger and compliance logic. The open-source landscape is genuinely functional: **Apache Fineract** powers 500+ institutions serving 65 million clients across 70 countries , **Hyperswitch** provides a Rust-based payment switch with 120+ processor connectors , and **FinAegis** delivers a 61-domain core banking reference platform with event sourcing and GraphQL .
+**Open-source emphasis**: Highlighting major active projects for self-hosted core banking, open-source payment orchestration, and programmable financial ledgers—ideal for fintechs seeking data sovereignty, avoiding per-account or per-transaction SaaS fees, and maintaining full control over their ledger and compliance logic.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global embedded finance market is estimated at **$114.7 billion to $189.2 billion in 2026** (up from ~$100B–$142B in 2025), driven by B2B embedded payments, lending, and vertical SaaS adoption. Overall, the sector is **moderately fragmented (low concentration)** because regional banking regulations and sponsor-bank relationships localize BaaS and compliance—though the **payments layer** exhibits higher concentration around global infrastructure leaders like Stripe and Adyen.
+
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Valuation / Scale | Starting Price | Free Tier / Sandbox Limit |
 | :--- | :--- | :--- | :--- | :--- |
@@ -31,45 +50,66 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Synctera](https://synctera.com/)** | BaaS platform for fintechs and sponsor banks combining ledger, cards, and compliance tooling with bank partnership orchestration. | **$100M–$250M** est. valuation ($118M+ raised) | **Synctera Labs from $60,000/yr** (+$10k fraud reserve, ~$1.50/acct/mo, ~$0.35/ACH); Enterprise from ~$240k/yr | **No free production tier**; free developer Sandbox with simulated funds (Labs tier capped at ~1,000 consumer / ~100 business accounts) |
 | **[Moov](https://moov.io/)** | Embedded payments infrastructure with a developer-first API covering ACH, cards, and wallet transfers. | **$110M–$250M** est. valuation ($78M–$100M+ raised) | **$0 setup fee**, pay-as-you-go (flat-rate or interchange cost-plus; e.g., ~$4.50/KYB check) | **No free production tier**; free developer Sandbox (`mode: sandbox`) for test money movement & instant $0.00 micro-deposits (API rate limits apply) |
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
-- **[Apache Fineract (Mifos X)](https://github.com/apache/fineract)**  
-  **The most widely deployed open-source core banking platform.** **MPL-2.0 licensed**, Java/Spring Boot. **500+ institutions serving 65+ million clients across 70 countries** . **Core banking modules**: customer management, account/wallet management, loan and savings management, general ledger, financial reporting, and payment orchestration . **RESTful APIs** with OpenAPI specifications; **Angular web front-end** for staff, **Kotlin mobile app** for field operations, and customer-facing mobile banking/wallet apps . **Batch API** supports transactional rollback via `enclosingTransaction=true` . **Mifos Initiative** is a fintech non-profit building digital public goods for financial inclusion . **Best for organizations wanting a proven, production-grade core banking foundation** with global deployment history and active community.
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  **The most complete open-source payment orchestration switch.** **Rust-based** for performance and reliability, with **120+ payment processor connectors** (Stripe, Adyen, Braintree, Worldpay, Checkout.com). Features **Intelligent Routing**, **Revenue Recovery**, **Vault** (PCI-compliant tokenization), **Reconciliation**, and **Cost Observability**.
 
-- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)**  
-  **The most complete open-source payment orchestration switch.** **Rust-based** for performance and reliability. **120+ payment processor connectors** including Stripe, Adyen, Braintree, Worldpay, and Checkout.com . **Modular architecture**: pick only the components you need—**Intelligent Routing** (route to highest predicted auth rate), **Revenue Recovery** (intelligent retry tuned by card bin, region, method), **Vault** (PCI-compliant tokenization with bring-your-own-vault support for VGS and TokenEx), **Reconciliation** (2-way and 3-way with backdated support), and **Cost Observability** (detect hidden fees and downgrades) . **Drop-in widgets** for PayPal, Apple Pay, Google Pay, Samsung Pay, Pay by Bank, and BNPL providers like Klarna . **Best for merchants and platforms wanting multi-PSP routing and payment orchestration** without vendor lock-in.
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  **Open-source subscription billing and payments platform.** **Java-based**, handling product catalogs, usage-based/subscription pricing, invoicing, and multi-gateway payment processing with an extensible plugin architecture.
 
-- **[FinAegis Core Banking Platform](https://github.com/FinAegis/core-banking-prototype-laravel)**  
-  **The most architecturally ambitious open-source core banking reference platform.** **Laravel 12 / PHP 8.4**, **61 DDD domain modules** with **event sourcing and CQRS** . **Schema-first GraphQL API** via Lighthouse PHP covering 45 domains . **Core banking**: multi-asset accounts, SEPA/SWIFT transfers, **3-tier KYC and AML screening**, treasury portfolio management, P2P lending with credit scoring, and **rule-based/behavioral fraud detection** . **Digital assets**: non-custodial wallet sends on Polygon, Base, Arbitrum, and Solana; **x402 HTTP 402 micropayments** in USDC for paid API calls . **Agent protocol**: **MCP server** with 14 tools, A2A messaging, escrow, and reputation system . **RegTech**: MiFID II reporting, MiCA compliance, FATF Travel Rule, and 4-jurisdiction adapters . **Multi-tenancy** with team-based data isolation . **Requirements**: PHP 8.4+, MySQL/PostgreSQL, Redis, Node.js 18+ . **⚠️ Critical caveat**: **open-source software does not make a deployment compliant**—FinAegis is a reference platform, not a bank or licensed financial service . **Best for developers studying how accounts, payments, compliance, and wallets fit together** or as a starting point for a custom system .
+- **[Apache Fineract (Mifos X)](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+  **The most widely deployed open-source core banking platform.** **MPL-2.0 licensed**, Java/Spring Boot, powering **500+ institutions serving 65+ million clients across 70 countries**. Includes customer management, accounts/wallets, loans, savings, general ledger, and RESTful APIs.
 
-- **[Open Source Bank (ishanperera)](https://github.com/ishanperera/opensourcebank)**  
-  **The most developer-friendly open-source core banking engine with a clean REST API.** **Apache 2.0 licensed**, Python 3.12 + FastAPI, PostgreSQL 16 . **Double-entry ledger**—every transaction creates balanced debit/credit entries; balances always sum to zero . **Idempotent transactions**—network retries never cause double-charges; every transaction has a unique idempotency key . **Account management**: create, freeze, close accounts; supports asset, liability, equity, revenue, and expense account types . **Multi-operation support**: deposits, withdrawals, P2P transfers, and reversals . **REST API** with auto-generated OpenAPI docs; **developer portal** with interactive API explorer, key management, and webhook configuration . **Admin dashboard** for monitoring accounts, transactions, and system health . **Security**: JWT + API keys, RBAC (Admin, Developer, Viewer), PII encryption (AES-256 field-level), and **immutable audit logging** . **Integrations**: Plaid Sandbox, Stripe Test Mode, and HMAC-signed webhooks . **Fraud detection**: rule-based engine flagging high-value transactions and rapid activity . **One-command setup**: `docker compose up` . **Best for fintech startups and developers** wanting a clean, well-documented core banking foundation to build neobanks, lending platforms, or payment apps on top of .
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  **Programmable, high-performance financial core ledger for modern fintechs.** Handles atomic multi-party transactions, double-entry accounting, and custom transaction modeling via **Numscript**.
 
-- **[Treasury for Claude Code](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code)**  
-  **The most complete open-source treasury management system for AI agents.** **Free and open source**, works with Claude Code, Codex, OpenCode, or Cursor . **No web front end**—a Postgres database and agent commands. **19 commands** covering **cash positioning** (`/position`), **13-week cash forecasting** (`/forecast`), **FX exposure and hedge cover** (`/fx-cover`), **debt facilities and covenants** (`/covenants`), **bank mandate review** (`/signatories`), **compliance checks** (`/compliance`), and **board report drafting** (`/draft-board-report`) . **Compliance checks cite their sources**: NZ IFRS 9 and AASB 9 paragraph 6.4.1 for hedge documentation and hedge ratio . **Demo mode**: `npm run demo` runs an embedded Postgres inside Node with a throwaway demo database . **Kyriba import**: `/import` brings bank balances, cash flows, and FX deals from CSV . **Best for treasury teams and CFOs** wanting an open-source, agent-driven treasury system without per-seat fees .
+- **[BankSystem](https://github.com/banksystembg/BankSystem)** [![GitHub stars](https://img.shields.io/github/stars/banksystembg/BankSystem?style=social&color=white)](https://github.com/banksystembg/BankSystem/stargazers)  
+  **Open-source ASP.NET Core banking system.** Supports user accounts, card management, secure payments, and cross-instance bank communication.
 
-### Additional Strong Open-Source Options
+- **[FinAegis Core Banking Platform](https://github.com/FinAegis/core-banking-prototype-laravel)** [![GitHub stars](https://img.shields.io/github/stars/FinAegis/core-banking-prototype-laravel?style=social&color=white)](https://github.com/FinAegis/core-banking-prototype-laravel/stargazers)  
+  **Architecturally ambitious open-source core banking reference platform.** **Laravel 12 / PHP 8.4**, **61 DDD domain modules** with event sourcing, CQRS, GraphQL API, 3-tier KYC/AML, RegTech adapters, and multi-tenancy.
 
-- **Conductor (malwarebo)** — **Open-source payment switch** supporting Stripe, Xendit, Airwallex, and Razorpay with **weighted scoring routing engine** (success rate, cost, latency, health), **circuit breakers**, **BIN/IIN routing**, **smart retry with exponential backoff**, and **experimental AI fraud detection** using OpenAI LLMs . **Best for merchants needing multi-provider payment routing** in Southeast Asia and India—smaller ecosystem than Hyperswitch but demonstrates the routing pattern clearly .
-- **Nexus Treasury (azaharizaman)** — **Atomic PHP package for treasury management** with policy management, authorization limits, approval workflows, multi-currency support, and status tracking . **MIT licensed** . **Best for Laravel/PHP teams** wanting treasury primitives as a composable package rather than a full application .
-- **money (thedavidweng)** — **Local-first, self-hostable personal finance backend for AI agents** . **CLI-first** with stable JSON contracts, **encrypted SQLite** storage, provider-neutral adapters (Plaid, Bridge, CSV), and **no required server**—runs on a laptop, in cron, or CI . **Best for power users and agents** wanting local financial data ownership—not a corporate embedded finance platform .
+- **[Open Source Bank (ishanperera)](https://github.com/ishanperera/opensourcebank)** [![GitHub stars](https://img.shields.io/github/stars/ishanperera/opensourcebank?style=social&color=white)](https://github.com/ishanperera/opensourcebank/stargazers)  
+  **Developer-friendly open-source core banking engine with a clean REST API.** **Apache 2.0 licensed**, Python 3.12 + FastAPI, PostgreSQL 16. Features double-entry ledger, idempotent transactions, RBAC, AES-256 PII encryption, and one-command `docker compose up`.
 
-**Frameworks for building custom systems**: Choose **Apache Fineract** for a proven core banking foundation with global deployment history , **Hyperswitch** for payment orchestration and routing across 120+ processors , or **Open Source Bank** for a clean, developer-friendly REST API core banking engine . For treasury management, **Treasury for Claude Code** provides an agent-driven system with compliance citations .
+- **[Treasury for Claude Code](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code)** [![GitHub stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/treasury-for-claude-code?style=social&color=white)](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code/stargazers)  
+  **Open-source treasury management system for AI agents.** Built on Postgres and agent commands covering cash positioning, 13-week cash forecasting, FX exposure, debt covenants, and compliance checks.
 
-## How to Contribute
+### 🧩 Additional Strong Open-Source Options
+- **money (thedavidweng)** — **Local-first, self-hostable personal finance backend for AI agents**. **CLI-first** with stable JSON contracts, **encrypted SQLite** storage, provider-neutral adapters (Plaid, Bridge, CSV), and **no required server**.
+
+**Frameworks for building custom systems**: Choose **Apache Fineract** for a proven core banking foundation, **Hyperswitch** for payment orchestration across 120+ processors, **Formance Ledger** for programmable multi-party ledgering, or **Open Source Bank** for a clean REST API core banking engine.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
+⭐ Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Embedded financial services platforms handle sensitive financial data, PII, and payment credentials; enforce PCI DSS compliance where card data is involved, and ensure your deployment meets applicable banking and lending regulations.
-- **Open-source software does not make a deployment compliant.** **FinAegis explicitly states** it is a reference platform, not a bank or licensed financial service—using it does not make your deployment compliant . **Apache Fineract is production-grade** with 500+ institutions, but requires a sponsor bank or license to operate as a financial service . **Hyperswitch handles payment orchestration** but does not provide banking accounts or hold funds . **Open Source Bank is a developer foundation**—you still need a banking partner for FDIC insurance and regulatory coverage . **Validate whether you need a managed BaaS provider (Unit, Synctera, Treasury Prime), a self-hosted core banking engine (Fineract, Open Source Bank), or payment orchestration (Hyperswitch)** before committing.
+- **Open-source software does not make a deployment compliant.** **FinAegis** is a reference platform, not a bank or licensed financial service. **Apache Fineract** is production-grade, but requires a sponsor bank or license to operate as a financial service. **Hyperswitch** handles payment orchestration but does not hold funds. **Open Source Bank** is a developer foundation—you still need a banking partner for FDIC insurance and regulatory coverage.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Embedded-Financial-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Embedded-Financial-Services&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for visiting **Awesome Embedded Financial Services**! 🙏 If you found this curated list helpful:
+
+- ⭐ **Star** this repository to bookmark it and help others discover it
+- 🍴 **Fork** it to customize or contribute new platforms and open-source tools
+- 📢 **Share** it with fellow fintech developers and platform engineers
+- ☕ **Buy me a coffee** on my [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
