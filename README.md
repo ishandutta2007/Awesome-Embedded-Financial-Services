@@ -1,6 +1,6 @@
 # Awesome-Embedded-Financial-Services
 
-# Top Embedded Financial Services Ecosystem
+## Top Embedded Financial Services Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Banking-as-a-Service, Payment Orchestration & Self-Hosted Core Banking Engines*  
