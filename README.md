@@ -22,23 +22,14 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Stripe Treasury](https://stripe.com/treasury)**  
-  **Embedded banking infrastructure natively integrated into Stripe.** Provides FDIC-insured bank accounts, money movement, and card issuing through Stripe's platform. Positioned for platforms already on Stripe Connect wanting to embed financial accounts without a separate BaaS provider.
-
-- **[Unit](https://unit.co/)**  
-  **Banking-as-a-Service platform with white-label UI components.** Offers accounts, cards, payments, and compliance infrastructure. **`<unit-elements-white-label-app>`** web component provides a drop-in banking interface with theme and language customization . Positioned for fintechs wanting BaaS with pre-built UI.
-
-- **[Synctera](https://synctera.com/)**  
-  **BaaS platform for fintechs and sponsor banks.** Combines ledger, cards, and compliance tooling with bank partnership orchestration. Positioned for companies needing a sponsor bank relationship alongside technology infrastructure.
-
-- **[Treasury Prime](https://treasuryprime.com/)**  
-  **Banking-as-a-Service API platform.** Provides accounts, payments, and card issuing through partner banks. Positioned for fintechs wanting direct bank partnerships with API-first infrastructure.
-
-- **[Modern Treasury](https://moderntreasury.com/)**  
-  **Payment operations platform for money movement at scale.** Covers ACH, wires, RTP, and FedNow with reconciliation and ledgering. Positioned for companies needing payment orchestration and reconciliation across multiple rails.
-
-- **[Moov](https://moov.io/)**  
-  **Embedded payments infrastructure with a developer-first API.** Covers ACH, cards, and wallet transfers. Positioned for platforms wanting direct payment rail access without a traditional processor.
+| Platform | Description | Valuation / Scale | Starting Price | Free Tier / Sandbox Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Treasury](https://stripe.com/treasury)** | Embedded banking infrastructure natively integrated into Stripe. Provides FDIC-insured bank accounts, money movement, and card issuing through Stripe Connect. | **$159B** valuation (Feb 2026); ~$6.8B revenue (2025) | **$0/mo** platform fee; $0.50/next-day ACH, $1.00/same-day ACH, $2.50/RTP after free allowance | **50 free domestic payouts/month**; unlimited free Test Mode sandbox (API rate limits apply) |
+| **[Modern Treasury](https://moderntreasury.com/)** | Payment operations platform for money movement at scale. Covers ACH, wires, RTP, and FedNow with reconciliation and ledgering. | **$2.0B–$2.2B** valuation (Series C); ~$10M–$50M est. revenue | Starts at **~$2,000/mo** ($24,000/yr minimum commitment) + per-transaction rail fees | **No free production tier**; free developer Sandbox for API/ledger testing (requires sales contract for live) |
+| **[Unit](https://unit.co/)** | Banking-as-a-Service platform with white-label UI components (`<unit-elements-white-label-app>`), accounts, cards, payments, and compliance. | **$1.2B** valuation (Series C); $100B+ annual transaction volume | **Custom enterprise** (platform minimum + interchange/deposit revenue share; contact sales) | **No free production tier**; free developer Sandbox (`api.s.unit.sh`) for KYC/KYB, accounts & card testing (no live funds) |
+| **[Treasury Prime](https://treasuryprime.com/)** | Banking-as-a-Service API platform providing accounts, payments, and card issuing through direct partner bank relationships. | **$376.8M** valuation (Series C); ~$11.4M est. revenue | **Custom enterprise** (monthly platform fee + partner bank minimums + per-transaction/card fees) | **No free production tier**; free developer Sandbox (`sandbox.treasuryprime.com`) for API & webhook simulation (no live funds) |
+| **[Synctera](https://synctera.com/)** | BaaS platform for fintechs and sponsor banks combining ledger, cards, and compliance tooling with bank partnership orchestration. | **$100M–$250M** est. valuation ($118M+ raised) | **Synctera Labs from $60,000/yr** (+$10k fraud reserve, ~$1.50/acct/mo, ~$0.35/ACH); Enterprise from ~$240k/yr | **No free production tier**; free developer Sandbox with simulated funds (Labs tier capped at ~1,000 consumer / ~100 business accounts) |
+| **[Moov](https://moov.io/)** | Embedded payments infrastructure with a developer-first API covering ACH, cards, and wallet transfers. | **$110M–$250M** est. valuation ($78M–$100M+ raised) | **$0 setup fee**, pay-as-you-go (flat-rate or interchange cost-plus; e.g., ~$4.50/KYB check) | **No free production tier**; free developer Sandbox (`mode: sandbox`) for test money movement & instant $0.00 micro-deposits (API rate limits apply) |
 
 ## Open-Source GitHub Projects
 
