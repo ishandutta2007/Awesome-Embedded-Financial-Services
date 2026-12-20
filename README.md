@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.g//jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Financial-Services/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Financial-Services?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Financial-Services/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Financial-Services?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Embedded-Financial-Services/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub oollowers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -52,28 +52,28 @@ The global embedded finance market is estimated at **$114.7 billion to $189.2 bi
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   **The most complete open-source payment orchestration switch.** **Rust-based** for performance and reliability, with **120+ payment processor connectors** (Stripe, Adyen, Braintree, Worldpay, Checkout.com). Features **Intelligent Routing**, **Revenue Recovery**, **Vault** (PCI-compliant tokenization), **Reconciliation**, and **Cost Observability**.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   **Open-source subscription billing and payments platform.** **Java-based**, handling product catalogs, usage-based/subscription pricing, invoicing, and multi-gateway payment processing with an extensible plugin architecture.
 
-- **[Apache Fineract (Mifos X)](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+- **[Apache Fineract (Mifos X)](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
   **The most widely deployed open-source core banking platform.** **MPL-2.0 licensed**, Java/Spring Boot, powering **500+ institutions serving 65+ million clients across 70 countries**. Includes customer management, accounts/wallets, loans, savings, general ledger, and RESTful APIs.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   **Programmable, high-performance financial core ledger for modern fintechs.** Handles atomic multi-party transactions, double-entry accounting, and custom transaction modeling via **Numscript**.
 
-- **[BankSystem](https://github.com/banksystembg/BankSystem)** [![GitHub stars](https://img.shields.io/github/stars/banksystembg/BankSystem?style=social&color=white)](https://github.com/banksystembg/BankSystem/stargazers)  
+- **[BankSystem](https://github.com/banksystembg/BankSystem)** [![GitHub_Stars](https://img.shields.io/github/stars/banksystembg/BankSystem?style=social&color=white)](https://github.com/banksystembg/BankSystem/stargazers)  
   **Open-source ASP.NET Core banking system.** Supports user accounts, card management, secure payments, and cross-instance bank communication.
 
-- **[FinAegis Core Banking Platform](https://github.com/FinAegis/core-banking-prototype-laravel)** [![GitHub stars](https://img.shields.io/github/stars/FinAegis/core-banking-prototype-laravel?style=social&color=white)](https://github.com/FinAegis/core-banking-prototype-laravel/stargazers)  
+- **[FinAegis Core Banking Platform](https://github.com/FinAegis/core-banking-prototype-laravel)** [![GitHub_Stars](https://img.shields.io/github/stars/FinAegis/core-banking-prototype-laravel?style=social&color=white)](https://github.com/FinAegis/core-banking-prototype-laravel/stargazers)  
   **Architecturally ambitious open-source core banking reference platform.** **Laravel 12 / PHP 8.4**, **61 DDD domain modules** with event sourcing, CQRS, GraphQL API, 3-tier KYC/AML, RegTech adapters, and multi-tenancy.
 
-- **[Open Source Bank (ishanperera)](https://github.com/ishanperera/opensourcebank)** [![GitHub stars](https://img.shields.io/github/stars/ishanperera/opensourcebank?style=social&color=white)](https://github.com/ishanperera/opensourcebank/stargazers)  
+- **[Open Source Bank (ishanperera)](https://github.com/ishanperera/opensourcebank)** [![GitHub_Stars](https://img.shields.io/github/stars/ishanperera/opensourcebank?style=social&color=white)](https://github.com/ishanperera/opensourcebank/stargazers)  
   **Developer-friendly open-source core banking engine with a clean REST API.** **Apache 2.0 licensed**, Python 3.12 + FastAPI, PostgreSQL 16. Features double-entry ledger, idempotent transactions, RBAC, AES-256 PII encryption, and one-command `docker compose up`.
 
-- **[Treasury for Claude Code](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code)** [![GitHub stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/treasury-for-claude-code?style=social&color=white)](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code/stargazers)  
+- **[Treasury for Claude Code](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code)** [![GitHub_Stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/treasury-for-claude-code?style=social&color=white)](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code/stargazers)  
   **Open-source treasury management system for AI agents.** Built on Postgres and agent commands covering cash positioning, 13-week cash forecasting, FX exposure, debt covenants, and compliance checks.
 
 ### 🧩 Additional Strong Open-Source Options
